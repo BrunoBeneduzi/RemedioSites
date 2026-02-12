@@ -31,7 +31,7 @@ public class RelatorioController {
 			this.cadastro.cadastrarRelatorio(relatorioADD);
 			
 		}catch(NullPointerException e ) {
-			
+			System.out.println("testando o compare do gitHub");
 			return ResponseEntity.status(HttpStatus.NOT_FOUND).body("O remedio não foi encontrado");
 		}
 		
